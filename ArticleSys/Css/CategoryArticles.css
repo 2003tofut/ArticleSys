@@ -1,0 +1,163 @@
+﻿/* 基础样式 */
+body {
+    font-family: 'Arial', sans-serif;
+    background: url('你的背景图片地址.jpg') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* 主容器 */
+.container {
+    display: flex;
+    gap: 30px;
+    max-width: 1300px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+}
+
+/* 分类列表（左侧） */
+.category-list {
+    width: 240px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+    .category-list a {
+        display: block;
+        padding: 14px 20px;
+        margin: 12px 0;
+        color: #2c3e50;
+        font-size: 1.15rem;
+        border-radius: 8px;
+        transition: all 0.25s ease;
+        text-decoration: none;
+        background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    }
+
+        .category-list a:hover {
+            background: linear-gradient(to right, #e9ecef, #dee2e6);
+            transform: translateX(8px);
+            box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+/* 文章列表（右侧） */
+.article-list {
+    flex: 1;
+    min-width: 0;
+    max-height: 60vh;
+    padding: 0 30px;
+}
+
+/* 文章项 */
+.article-item {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .article-item:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    }
+
+    .article-item h3 a {
+        color: #2980b9;
+        font-size: 1.3rem;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+        .article-item h3 a:hover {
+            color: #2471a3;
+            text-decoration:none;
+        }
+
+    .article-item p {
+        color: #34495e;
+        line-height: 0.5;
+        margin: 15px 0;
+    }
+
+    .article-item small {
+        color: #7f8c8d;
+        font-size: 0.9rem;
+        display: block;
+        border-top: 1px solid #ecf0f1;
+        padding-top: 12px;
+    }
+
+/* 滚动条定制 */
+.article-list::-webkit-scrollbar {
+    width: 8px;
+    background: rgba(245, 245, 245, 0.8);
+}
+
+.article-list::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    border-radius: 6px;
+}
+
+    .article-list::-webkit-scrollbar-thumb:hover {
+        background: linear-gradient(45deg, #2980b9, #2471a3);
+    }
+
+/* 标题栏 */
+.head-cate {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+    .head-cate h3 {
+        color: #2c3e50;
+        font-size: 1.8rem;
+        margin: 0;
+        text-align: center;
+    }
+
+#categoryName {
+    color: #e74c3c;
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+/* 分页样式 */
+.pagination-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    padding: 15px 0;
+    margin: 30px 0;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-pagination {
+    padding: 8px 30px;
+    border: 2px solid #3498db;
+    background: none;
+    color: #3498db;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    order: 1; /* 保持按钮在页码两侧 */
+}
+
+.page-info {
+    order: 2; /* 将页码信息置于按钮中间 */
+    margin: 0 15px;
+    font-weight: 500;
+}

@@ -1,0 +1,424 @@
+﻿body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('../images/back.png'); /* 设置背景图片 */
+    background-size: cover; /* 使背景图片覆盖整个页面 */
+    background-position: center; /* 居中显示背景图片 */
+    background-attachment: fixed; /* 背景图片固定，不随滚动条滚动 */
+}
+
+/* 顶部 Banner */
+.banner {
+    background-color: rgba(44, 62, 80, 0.8);
+    padding: 20px 40px; /* 增加内边距 */
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    border-bottom: 5px solid #2196F3;
+}
+
+/* Banner内容容器 */
+.banner-content {
+    display: flex;
+    align-items: center;
+}
+
+/* Banner按钮通用样式 */
+.banner-button {
+    margin-left: auto; /* 使按钮靠右 */
+    background-color: rgba(255, 255, 255, 0.7); /* 使用 RGBA 设置透明度 */
+    color: black; /* 按钮文字颜色 */
+    padding: 20px 30px; /* 按钮内边距 */
+    text-decoration: none; /* 去除下划线 */
+    transition: background-color 0.3s; /* 背景色渐变效果 */
+}
+.RR {
+    margin-left: auto; /* 使按钮靠右 */
+    background-color: rgba(255, 255, 255, 0.7); /* 使用 RGBA 设置透明度 */
+    color: black; /* 按钮文字颜色 */
+    padding: 20px 30px; /* 按钮内边距 */
+    text-decoration: none; /* 去除下划线 */
+    transition: background-color 0.3s; /* 背景色渐变效果 */
+    border-radius: 0 10px 10px 0; /* 左上角和左下角应用圆角，其他角保持直角 */
+}
+    .RR:hover {
+    background-color: #0b7bec; /* 鼠标悬停时按钮背景色 */
+}
+    .banner-button:hover {
+        background-color: #0b7bec; /* 鼠标悬停时按钮背景色 */
+    }
+
+/* 顶部 Banner 右侧区域样式 */
+.banner-right {
+    display: flex; /* 使用flex布局 */
+    flex-direction: column; /* 子元素垂直排列 */
+    align-items: flex-start; /* 子元素在容器中左对齐 */
+    padding: 10px; /* 内边距 */
+}
+
+    /* 按钮和标签样式 */
+    .banner-right a, .banner-right img {
+        margin-bottom: 10px; /* 每个元素下方的外边距 */
+        width: 100%; /* 宽度占满容器 */
+        text-align: left; /* 文本左对齐 */
+    }
+
+    /* 图片样式 */
+    .banner-right img {
+        border-radius: 50%; /* 圆形图片 */
+        margin-bottom: 10px; /* 图片下方的外边距 */
+    }
+
+    /* 链接按钮样式 */
+    .banner-right a {
+        background-color: #3498db; /* 按钮背景色 */
+        color: white; /* 文字颜色 */
+        padding: 10px; /* 内边距 */
+        width:75px;
+        text-decoration: none; /* 去除下划线 */
+        border-radius: 5px; /* 圆角 */
+        transition: background-color 0.3s; /* 背景色过渡效果 */
+    }
+
+        /* 链接按钮悬停效果 */
+        .banner-right a:hover {
+            background-color: #2980b9; /* 悬停时背景色 */
+        }
+
+    /* 为确保所有元素都能正确显示，可以为不可见的元素设置默认样式 */
+    .banner-right .hide-by-default {
+        display: none; /* 默认不显示 */
+    }
+
+.banner-left {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+    .banner-left .btn {
+        background-color: #007bff;
+        color: white;
+        border: none;
+        padding: 10px 18px; /* 减小按钮尺寸 */
+        font-size: 14px; /* 减小字体大小 */
+        font-weight: bold;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        text-decoration: none;
+    }
+
+.banner-left .btn:hover {
+    background-color: #2980b9;
+}
+
+.banner-left span {
+    font-size: 14px; /* 减小字体大小 */
+    font-weight: bold;
+    color: #fff;
+    margin-right: 20px;
+}
+
+.search-box {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    margin-right: 10px;
+}
+
+    .search-box:focus {
+        border-color: #2196F3;
+        outline: none;
+    }
+
+/* 轮播图容器 */
+.carousel {
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+    margin-top: 20px;
+    width: 80%;
+    max-width: 950px;
+    margin: 0 auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* 轮播图片 */
+.carousel-images {
+    display: flex;
+    transition: transform 1s ease-in-out;
+}
+
+    /* 轮播图片样式 */
+    .carousel-images img {
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+    }
+
+
+/* 鼠标悬停时按钮效果 */
+.carousel-btn:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* 轮播图左侧图片样式 */
+.carousel-left {
+    width: 30%; /* 根据实际需要调整宽度 */
+    height: auto; /* 保持图片比例 */
+    overflow: hidden; /* 防止图片超出容器 */
+    position: relative; /* 为绝对定位做准备 */
+}
+
+/* 轮播图右侧图片样式 */
+.carousel-right {
+    width: 30%; /* 根据实际需要调整宽度 */
+    height: auto; /* 保持图片比例 */
+    overflow: hidden; /* 防止图片超出容器 */
+    position: relative; /* 为绝对定位做准备 */
+}
+
+/* 星星动画容器 */
+.star-container {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    pointer-events: none; /* 使星星容器不可交互 */
+    z-index: 1;
+}
+
+
+.carousel-indicators {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+}
+
+    .carousel-indicators span {
+        height: 12px;
+        width: 12px;
+        margin: 0 5px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.6);
+        cursor: pointer;
+    }
+
+    .carousel-indicators .active {
+        background-color: #2196F3;
+    }
+
+/* 分类导航栏样式 */
+.category-bar {
+    background-color: #333; /* 深色背景 */
+    padding: 10px 20px; /* 调整内边距，使其更紧凑 */
+    margin-right:225px;
+    border-radius: 10px; /* 圆角效果 */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* 添加阴影 */
+    text-align: center; /* 文字居中对齐 */
+}
+
+    .category-bar ul {
+        display: inline-flex; /* 使用 inline-flex 使它在水平中心对齐 */
+        justify-content: center; /* 居中对齐 */
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .category-bar li {
+        margin: 0 10px; /* 每个项之间有一定间距 */
+    }
+
+        .category-bar li a {
+            color: #fff; /* 白色文字 */
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            padding: 8px 15px; /* 给每个分类添加内边距 */
+            border-radius: 5px; /* 圆角 */
+            transition: background-color 0.3s, color 0.3s; /* 增加平滑过渡效果 */
+        }
+        
+            .category-bar li a:hover {
+                background-color: #007bff; /* 鼠标悬停时背景色变化 */
+                color: white; /* 鼠标悬停时文字颜色变化 */
+            }
+
+            .category-bar li a.active {
+                background-color: #0056b3; /* 激活项的背景颜色 */
+                color: #fff;
+            }
+
+
+
+/* 主内容区域 */
+.content {
+    display: flex; /* 使用flex布局 */
+    flex-wrap: wrap; /* 允许子元素换行 */
+    margin: 20px;
+}
+
+    .content .main {
+        flex-grow: 1;
+        padding: 20px;
+        width: 80%;
+        max-width: 900px;
+        background-color: rgba(255, 255, 255, 0.3); /* 使用 RGBA 设置透明度 */
+        margin: 0 auto; /* 使其居中 */
+        text-align: center;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        margin: 0 20px 0 25px; /* 增加左边距，减少右边距 */
+    }
+
+
+/* 底部 Footer */
+footer {
+    background-color: rgba(44, 62, 80, 0.8); /* 深色背景，提升页面的稳重感，使用 rgba */
+    color: #ecf0f1; /* 浅色文字，提高可读性 */
+    padding: 30px 0; /* 增加内边距，提升整体美观 */
+    text-align: center;
+    margin-top: 30px; /* 与上方内容保持一定的间距 */
+    border-top: 5px solid #2196F3; /* 添加顶部蓝色边框，增加层次感 */
+}
+
+    footer .footer-content {
+        max-width: 1200px; /* 限制内容宽度，避免过宽 */
+        margin: 0 auto; /* 居中显示 */
+    }
+
+        footer .footer-content p {
+            margin: 0;
+            font-size: 14px; /* 设置合适的字体大小 */
+            color: #ecf0f1; /* 浅色文字，适合深色背景 */
+            font-weight: 300; /* 文字稍微变细，显得更加现代 */
+        }
+
+    footer .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 20px 0 0;
+        display: flex;
+        justify-content: center; /* 居中对齐 */
+    }
+
+        footer .footer-links li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        footer .footer-links a {
+            text-decoration: none;
+            color: #ecf0f1; /* 统一文字颜色 */
+            font-size: 16px; /* 增大文字尺寸 */
+            transition: color 0.3s ease; /* 添加颜色变化过渡效果 */
+        }
+
+            footer .footer-links a:hover {
+                color: #ffeb3b; /* 悬停时变为黄色，提升交互体验 */
+            }
+
+.home-button {
+    position: absolute;
+    top: 30px; /* 调整这个值来控制按钮与顶部的距离 */
+    right: 20px;
+}
+
+.home-btn {
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+    .home-btn:hover {
+        background-color: #0056b3;
+    }
+
+/* 美化 DropDownList */
+#ddlCategories {
+    background-color: rgba(255, 255, 255, 0.9); /* 使用 RGBA 设置透明度 */
+    border: 1px solid #ccc;
+    padding: 20px 30px;
+    font-size: 16px;
+    transition: all 0.3s ease-in-out;
+    border-radius: 10px 0 0 10px; /* 左上角和左下角应用圆角，其他角保持直角 */
+}
+    #ddlCategories:hover {
+        background-color: #0b7bec; /* 鼠标悬停时按钮背景色 */
+    }
+
+    /* 下拉菜单项的样式 */
+    #ddlCategories option {
+        padding: 10px;
+        font-size: 16px;
+    }
+
+.logo {
+    width: 220px; /* 设置 logo 的宽度 */
+    height: 60px;
+    border-radius: 6px; /* 圆角效果 */
+    box-shadow: 6px 6px 6px 6px rgba(0, 0, 0, 0.4); /* 添加阴影 */
+    transition: transform 0.3s ease; /* 添加鼠标悬停时的动画效果 */
+}
+
+    .logo:hover {
+        transform: scale(1.3); /* 鼠标悬停时放大 logo */
+    }
+
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .banner-left, .banner-right {
+        flex: 1;
+        justify-content: flex-start;
+    }
+
+    .carousel-indicators {
+        display: none;
+    }
+
+    .category-bar ul {
+        flex-direction: column;
+    }
+
+        .category-bar ul li {
+            margin: 10px 0;
+        }
+
+    .content {
+        flex-direction: column;
+        margin: 0;
+    }
+
+    .sidebar, .rightbar {
+        width: 100%;
+        margin: 0;
+        margin-bottom: 20px;
+    }
+
+    .rightbar {
+        margin-left: 0;
+    }
+
+    .main {
+        width: 100%;
+        margin: 0;
+    }
+}

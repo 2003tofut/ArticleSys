@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="14ee4bce805f45549ba249281e961925" Name="Diagram1" ZoomLevel="74">
+        <EntityTypeShape EntityType="ArticleDBModel.Articles" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="ArticleDBModel.Categories" Width="1.5" PointX="0.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ArticleDBModel.Comments" Width="1.5" PointX="5.25" PointY="1.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ArticleDBModel.Users" Width="1.5" PointX="0.75" PointY="1.125" IsExpanded="true" />
+        <AssociationConnector Association="ArticleDBModel.FK__Articles__Catego__3E52440B" ManuallyRouted="false" />
+        <AssociationConnector Association="ArticleDBModel.FK__Articles__UserId__33D4B598" ManuallyRouted="false" />
+        <AssociationConnector Association="ArticleDBModel.FK__Comments__Articl__37A5467C" ManuallyRouted="false" />
+        <AssociationConnector Association="ArticleDBModel.FK__Comments__UserId__38996AB5" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="ArticleDBModel.UserFavorites" Width="1.5" PointX="5.125" PointY="4.875" />
+        <AssociationConnector Association="ArticleDBModel.FK__UserFavor__Artic__5DCAEF64" />
+        <AssociationConnector Association="ArticleDBModel.FK__UserFavor__UserI__5CD6CB2B" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

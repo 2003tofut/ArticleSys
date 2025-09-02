@@ -1,0 +1,237 @@
+﻿/* 页面标题 */
+.page-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2196F3; /* 蓝色 */
+    margin-bottom: 20px;
+}
+
+/* 文章条目 */
+.article-item {
+    background-color: rgba(255, 255, 255, 0.6); /* 使用 RGBA 设置透明度 */
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    max-width:850px;
+    margin:0 auto;
+}
+
+    .article-item:hover {
+        transform: translateY(-5px); /* 鼠标悬停时微微上移 */
+    }
+
+/* 文章标题 */
+.article-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2196F3; /* 蓝色 */
+    margin: 0;
+}
+
+    .article-title a {
+        text-decoration: none;
+        color: #2196F3; /* 蓝色 */
+        transition: color 0.3s;
+    }
+
+        .article-title a:hover {
+            color: #1976D2; /* 悬停时更深的蓝色 */
+        }
+
+/* 文章元数据（分类、发布时间、作者） */
+.article-meta {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #2196F3; /* 蓝色 */
+}
+
+    .article-meta span {
+        margin-right: 15px;
+    }
+
+/* 文章内容摘录 */
+.article-snippet {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+/* 文章分隔线 */
+.article-divider {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}
+
+/* 页码按钮 */
+/* 添加数字分页按钮的样式 */
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* 新增居中 */
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+    .pagination button {
+        padding: 8px 18px;
+        border: none;
+        border-radius: 6px;
+        background: #f8f9fa;
+        color: #2c3e50;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-size: 15px;
+        font-weight: 500;
+        border: 1px solid #dee2e6;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+.page-input {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    color: #495057;
+    background: #fff;
+    padding: 8px 15px;
+    border-radius: 6px;
+    border: 1px solid #dee2e6;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+    .page-input input {
+        width: 65px;
+        padding: 8px;
+        border: 2px solid #007bff; /* 更明显的边框 */
+        border-radius: 4px;
+        text-align: center;
+        font-size: 16px;
+        font-weight: bold; /* 加粗数字 */
+        color: #2c3e50; /* 更深色 */
+        background: #f8f9fa;
+    }
+
+    .page-input span {
+        color: #6c757d; /* 辅助文字颜色 */
+        font-weight: normal;
+        white-space: nowrap; /* 防止换行 */
+    }
+
+    /* 跳转按钮特殊样式 */
+    .page-input button {
+        padding: 8px 18px;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        transition: background 0.3s;
+        font-weight: 500;
+        margin-left: 5px;
+    }
+
+    /* 当前页码高亮 */
+    .page-input input:focus {
+        border-color: #0056b3;
+        background: #fff;
+        box-shadow: 0 0 0 3px rgba(0,123,255,.25);
+    }
+
+/* 移动端适配 */
+@media (max-width: 576px) {
+    .pagination {
+        gap: 8px;
+        padding: 10px;
+    }
+
+        .pagination button {
+            padding: 8px 14px;
+            font-size: 14px;
+        }
+
+    .page-input {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+
+        .page-input input {
+            width: 50px;
+            font-size: 14px;
+        }
+}
+
+
+
+.search-bar {
+    max-width:350px;
+    margin:0 auto;
+    margin-bottom:20px;
+}
+
+/* 美化搜索框 */
+.search-box {
+    width: 180px;
+    padding: 8px 12px;
+    font-size: 16px;
+    border: 2px solid #2196F3;
+    border-radius: 24px;
+    transition: border-color 0.3s;
+}
+
+    .search-box:focus {
+        border-color: #1976D2;
+    }
+
+/* 美化搜索按钮 */
+.search-button {
+    padding: 8px 20px;
+    font-size: 16px;
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 24px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+    .search-button:hover {
+        background-color: #1976D2;
+    }
+
+.scrollable-list {
+    background-color: rgba(255, 255, 255, 0.7);
+    max-width:950px;
+    margin:0 auto;
+    border-radius:10px;
+}
+
+/* 返回顶部按钮 */
+#backToTop {
+    position: fixed;
+    bottom: 20px; /* 距离底部 20px */
+    right: 20px; /* 距离右边 20px */
+    display: none; /* 默认隐藏按钮 */
+    z-index: 9999; /* 确保按钮显示在最上层 */
+    border-radius: 50%; /* 圆形按钮 */
+    width: 50px; /* 按钮宽度 */
+    height: 50px; /* 按钮高度 */
+    background-color: rgba(255, 255, 255, 0.8); /* 半透明白色背景 */
+    border: 2px solid #2196F3; /* 蓝色边框 */
+    color: #2196F3; /* 图标颜色 */
+    font-size: 16px; /* 文本大小 */
+    text-align: center;
+    line-height: 50px; /* 文字居中 */
+    cursor: pointer;
+    transition: all 0.3s ease; /* 平滑过渡效果 */
+}
+
+    /* 鼠标悬停时的样式 */
+    #backToTop:hover {
+        background-color: #2196F3; /* 背景颜色改为蓝色 */
+        color: white; /* 文字颜色改为白色 */
+        border-color: #1976D2; /* 边框颜色变深 */
+    }

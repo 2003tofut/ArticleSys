@@ -1,0 +1,79 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background-image: url('../images/8569055.jpg'); /* 替换为你的背景图片URL */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    max-width: 400px;
+    width: 100%;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.5); /* 添加透明度以突出显示登录表单 */
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+    .login-container h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-control {
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+    .btn-primary:hover {
+        background-color: #0056b3;
+    }
+
+.error-message {
+    color: red;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.register-link {
+    text-align: center;
+    display: block;
+    margin-top: 15px;
+}
+
+    .register-link a {
+        text-decoration: none;
+        color: #007bff;
+    }
+
+        .register-link a:hover {
+            text-decoration: underline;
+        }
+
+.profile-img-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+    .profile-img-container img {
+        max-width: 100px;
+        border-radius: 50%;
+        border: 2px solid #ddd;
+    }

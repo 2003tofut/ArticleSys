@@ -1,0 +1,48 @@
+﻿.nav-pills .nav-link {
+    margin: 2px 0;
+    border: 1px solid #dee2e6;
+    transition: all 0.3s ease;
+}
+
+    .nav-pills .nav-link.active {
+        border-color: #0d6efd;
+        box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+    }
+
+.module {
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* 分页容器 */
+.pagination {
+    display: inline-block;
+    margin: 10px 0;
+}
+
+    .pagination .page-link,
+    .pagination .current-page {
+        display: inline-block;
+        margin: 0 2px;
+        padding: 6px 12px;
+        border: 1px solid #ddd;
+        text-decoration: none;
+        color: #007bff;
+        border-radius: 4px;
+    }
+
+        .pagination .page-link:hover {
+            background-color: #e9ecef;
+        }
+
+    .pagination .current-page {
+        background-color: #007bff;
+        border-color: #007bff;
+        color: #fff;
+    }

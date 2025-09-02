@@ -1,0 +1,110 @@
+﻿body {
+    background-color: #f0f0f0; /* 浅灰色背景 */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* 移除了 flex 布局属性 */
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 100%;
+    max-width: 600px;
+    margin: 50px auto; /* 居中显示 */
+}
+
+h2, h3 {
+    text-align: center;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.form-control, .form-select {
+    border-radius: 4px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+    .form-control:focus, .form-select:focus {
+        border-color: #66afe9;
+        outline: 0;
+        box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.6);
+    }
+
+.btn {
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+    border: none;
+}
+
+    .btn-primary:hover {
+        background-color: #0056b3;
+    }
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+}
+
+    .btn-secondary:hover {
+        background-color: #5a6268;
+    }
+
+.error-message {
+    color: #dc3545;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* 文章标题输入框样式 */
+.txtTitle {
+    font-size: 14px; /* 增大字体大小 */
+    padding: 15px; /* 增加内边距 */
+    width: 100%; /* 设置宽度为100% */
+    max-width: 950px; /* 设置最大宽度为100% */
+    box-sizing: border-box; /* 确保内边距和边框宽度包含在宽度内 */
+    border: 2px solid #ccc; /* 增加边框宽度和颜色 */
+    border-radius: 8px; /* 增加边框圆角 */
+    -webkit-transition: border-color 0.3s ease-in-out; /* 过渡效果，用于hover状态 */
+    transition: border-color 0.3s ease-in-out;
+    margin-bottom: 20px; /* 增加下边距 */
+}
+
+    .txtTitle:focus {
+        border-color: #007bff; /* 当输入框获得焦点时的边框颜色 */
+        outline: none; /* 移除焦点时的轮廓线 */
+        box-shadow: 0 0 10px rgba(0, 123, 255, 0.3); /* 增加阴影效果 */
+    }
+
+    /* 占位符文字样式 */
+    .txtTitle::placeholder {
+        color: #888; /* 占位符文字颜色 */
+        font-style: italic; /* 斜体 */
+    }
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .container {
+        margin: 10px;
+    }
+}

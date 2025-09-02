@@ -1,0 +1,17 @@
+﻿/* 返回首页按钮放到右上角 */
+.btn-back {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+    .btn-back:hover {
+        background-color: #0056b3;
+        text-decoration: none;
+    }
